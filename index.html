@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Code Generator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📱 QR Code Generator</h1>
+
+<p class="subtitle">
+Generate QR Codes instantly for URLs, text and more.
+</p>
+
+<input
+type="text"
+id="qrText"
+placeholder="Enter URL or Text">
+
+<div class="buttons">
+
+<button onclick="generateQR()">
+Generate QR
+</button>
+
+<button onclick="clearQR()">
+Clear
+</button>
+
+</div>
+
+<div id="qrcode"></div>
+
+<a
+id="downloadBtn"
+download="QRCode.png">
+Download QR
+</a>
+
+<footer>
+
+<h3>Made with ❤️ by Nishi</h3>
+
+<p>📧 nishi20060@gmail.com</p>
+
+<a
+href="https://digitalheroesco.com"
+target="_blank">
+
+<button class="heroBtn">
+Built for Digital Heroes 🚀
+</button>
+
+</a>
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

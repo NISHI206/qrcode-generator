@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.container{
+    width:420px;
+    background:rgba(255,255,255,0.95);
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.container:hover{
+    transform:translateY(-6px);
+}
+
+h1{
+    color:#222;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:25px;
+    font-size:15px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:2px solid #4facfe;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 12px rgba(37,99,235,.3);
+}
+
+.buttons{
+    display:flex;
+    gap:12px;
+    margin-top:20px;
+}
+
+button{
+    flex:1;
+    padding:13px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+#qrcode{
+    margin:30px auto;
+    width:240px;
+    min-height:240px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+#downloadBtn{
+    display:none;
+    text-decoration:none;
+    background:#16a34a;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+#downloadBtn:hover{
+    background:#15803d;
+}
+
+footer{
+    margin-top:30px;
+    border-top:1px solid #ddd;
+    padding-top:20px;
+}
+
+footer h3{
+    color:#222;
+    margin-bottom:8px;
+}
+
+footer p{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.heroBtn{
+    background:#ff5722;
+}
+
+.heroBtn:hover{
+    background:#e64a19;
+}
+
+@media(max-width:480px){
+
+.container{
+    width:92%;
+    padding:25px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+button{
+    width:100%;
+}
+
+#qrcode{
+    width:200px;
+    min-height:200px;
+}
+
+}
